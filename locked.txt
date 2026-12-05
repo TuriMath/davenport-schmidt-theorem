@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+1d85e9f3ec75fe2e98abf5f3741395a825f7830cf0678b84f9f0ff0009f4e038  Theorems/DavenportSchmidtTheorem/A.lean
+39a2aa698f68920e989d28812fdf5cdc6ab087efbd588e0686f976423fa44343  Theorems/DavenportSchmidtTheorem/B.lean
+841edeb565dadce7de6e5ef7c9c3a5c56444fa103ea4ee968ab46a12e8e878c9  Theorems/DavenportSchmidtTheorem/Equiv.lean
